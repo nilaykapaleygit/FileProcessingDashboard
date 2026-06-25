@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: file-processing-dashboard
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=FILE_PROCESSOR;encrypt=false
+    username: file_processor_app_user
+    password: S3cureP@ssw0rd!2026
+
+  jpa:
+    show-sql: true
+
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8091
